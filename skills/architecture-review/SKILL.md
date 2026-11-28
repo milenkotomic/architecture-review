@@ -107,7 +107,9 @@ the scoped area is in reasonable shape and what you looked at.
 
 ### 5. Write the report
 
-Build the page as `references/report.md` describes and open it. In chat give
+Build the page as `references/report.md` describes and open it. When the
+`system-map` skill is available, it draws the before and after pictures
+(`references/report.md`, "With system-map"); the report works without it. In chat give
 the path, the candidates as a numbered list of titles with their strength,
 and your first pick with one sentence of reason. Then ask which one they want
 to go through. Do not propose interfaces yet; the page shows the direction,

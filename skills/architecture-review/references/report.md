@@ -92,6 +92,27 @@ Choose the form that fits the candidate, and vary them across the page.
 - **Call tree**: nested boxes for a tree of calls. After: the same tree as
   one box with the now-internal calls faded inside.
 
+**With system-map.** When the `system-map` skill is in this session's skill
+list, draw the boxes and arrows form and the call tree form with it instead
+of by hand: invoke the skill, follow its "For another skill" section, and
+inline the SVG that `map.py svg` writes into the card. One `architecture`
+map for before, one for after:
+
+- a module is a node; give it `emphasis: true` when it is the deep module of
+  the after picture, and `faded: true` for its former parts kept for
+  orientation;
+- a seam is a group: the modules on one side of it share a group, and its
+  dashed outline is the seam;
+- a leak is an edge with `kind: "leak"`, from the module that knows to the
+  module whose internals it knows;
+- the before map carries `repo` and cites the files the card names, so its
+  boxes are checked against the code; the after map is a proposal, so it has
+  no `repo` and no citations;
+- "N callers" is one node of kind `external` labelled with the count.
+
+The cross-section and mass forms stay hand-drawn: system-map has no shape
+for them. Without the skill, draw every form by hand as described here.
+
 Rules for all of them:
 
 - Label every box with the real name from the code, in small uppercase

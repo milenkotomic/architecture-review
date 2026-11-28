@@ -12,7 +12,10 @@ write-up, and changes no code.
   caller counts and the history behind every claim.
 - **An offline report**: one HTML page with a before and after picture per
   candidate, drawn with inline HTML and SVG. Nothing is loaded from the
-  network.
+  network. With the
+  [system-map](https://github.com/milenkotomic/system-map) plugin installed,
+  the pictures are laid out by its script and the before picture is checked
+  against the code.
 - **One fixed vocabulary**: module, interface, depth, seam, adapter,
   leverage, locality, so candidates can be compared.
 - **A conversation on the one you pick**: constraints, dependencies, what
