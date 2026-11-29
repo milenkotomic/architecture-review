@@ -21,7 +21,7 @@ described in those terms. Read `references/report.md` before writing the page.
 | History window | the last 6 months of commits | the repo is younger or quieter: widen until there are about 200 commits |
 | Candidates | at most 5, ranked | the user asks for more |
 | Report | `~/.claude/architecture-reviews/<project>/<YYYY-MM-DD>-<slug>.html`, opened with `open`, never inside the repo | the user names a path |
-| Earlier decisions | `~/.claude/architecture-reviews/<project>/decided.md`, read at the start | the project keeps ADRs: read those too |
+| Earlier decisions | `~/.claude/architecture-reviews/<project>/decided.md`, read at the start | the project keeps ADRs, in the repo or under `~/.claude/design-docs/<project>/`: read those too |
 | Language | the user's language; Spanish means Chilean or neutral Spanish, never voseo | the user asks for another |
 
 Create the store folder owner-only (`mkdir -p -m 700`): the report holds file
@@ -50,7 +50,11 @@ where change happens.
 
 Read `decided.md` if it exists, and the project's ADRs, glossary or
 architecture notes when it has them. They name things, and they list
-decisions this review does not reopen.
+decisions this review does not reopen. Documents the `design-doc` skill
+stored for this project are in `~/.claude/design-docs/<project>/`: read the
+ones whose header says type ADR. Only status `accepted` counts as decided; a
+`draft` or `in review` ADR is a proposal, so mention it when a candidate
+touches the same ground.
 
 State the scope in one line before exploring.
 
@@ -157,7 +161,10 @@ not suggest it again. A rejection with no lasting reason ("not now") is
 recorded as "not now", and a later review may raise it again.
 
 When the result needs other people's agreement, say that a design document or
-an ADR is the next step, and stop there.
+an ADR is the next step, and stop there. When the `design-doc` skill is in
+this session's skill list, name it (`/design-doc adr` for one decision,
+`/design-doc design` for the shape of the new module) and say that the
+write-up above is its starting material. Do not start it yourself.
 
 ## Rules
 

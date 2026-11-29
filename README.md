@@ -22,7 +22,10 @@ write-up, and changes no code.
   the new module owns, which tests survive, and the steps to get there. On
   request, three subagents design the interface three different ways.
 - **It remembers decisions**: what you rejected, and why, is not suggested
-  again.
+  again. Accepted ADRs written with the
+  [design-doc](https://github.com/milenkotomic/design-doc) plugin count too,
+  and when a refactor needs other people's agreement the review points at
+  that plugin for the ADR or the design doc.
 
 Reports and decisions are stored outside the repo, under
 `~/.claude/architecture-reviews/<project>/`.
