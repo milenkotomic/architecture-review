@@ -22,6 +22,7 @@ described in those terms. Read `references/report.md` before writing the page.
 | Candidates | at most 5, ranked | the user asks for more |
 | Report | `~/.claude/architecture-reviews/<project>/<YYYY-MM-DD>-<slug>.html`, opened with `open`, never inside the repo | the user names a path |
 | Earlier decisions | `~/.claude/architecture-reviews/<project>/decided.md`, read at the start | the project keeps ADRs, in the repo or under `~/.claude/design-docs/<project>/`: read those too |
+| `<project>` | the name of the main repository's folder (inside a git worktree: the repository the worktree belongs to, the parent of `git rev-parse --path-format=absolute --git-common-dir`, never the worktree's own folder), or of the current folder outside git | the user names one |
 | Language | the user's language; Spanish means Chilean or neutral Spanish, never voseo | the user asks for another |
 
 Create the store folder owner-only (`mkdir -p -m 700`): the report holds file

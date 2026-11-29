@@ -1,6 +1,6 @@
 {
   "name": "architecture-review",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Scan a codebase for structural friction and propose at most five refactors that put more behaviour behind a smaller interface, shown as an offline HTML report with before and after pictures. Read-only.",
   "author": {
     "name": "Milenko Tomic",
