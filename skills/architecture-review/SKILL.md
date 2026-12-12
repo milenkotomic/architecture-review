@@ -1,6 +1,6 @@
 ---
 name: architecture-review
-description: Scan a codebase for places where the structure itself causes friction (many thin modules to follow one idea, interfaces as complicated as what they hide, logic that cannot be tested where the bugs are) and propose at most five refactors that would put more behaviour behind a smaller interface. Shows them as an offline HTML report with a before and after picture per candidate, then talks through the one the user picks. Read-only, changes no code. Use when the user says "architecture review", "where is this codebase hard to change", "find refactoring candidates", "what should we refactor first", "why is this module so hard to test", "improve the architecture", and in Spanish "revisión de arquitectura", "dónde cuesta cambiar este código", "busca candidatos de refactor", "qué refactorizamos primero", "mejoremos la arquitectura". Not for reviewing a diff or a pull request, not for style or lint findings, and not for carrying out the refactor.
+description: Read-only review of where a codebase's structure makes it hard to change or test, ending in at most five ranked refactor candidates on an offline HTML report and a talk-through of the one the user picks. Use for requests, in English or Spanish, to review the architecture, find or rank refactoring candidates, or explain why an area is hard to change or test. Not for reviewing a diff or pull request, style or lint findings, or carrying out the refactor.
 argument-hint: "[area or pain point | list]"
 ---
 
@@ -62,12 +62,13 @@ State the scope in one line before exploring.
 ### 2. Explore
 
 Walk the scoped area and note friction where you feel it, not from a
-checklist. Use a subagent with a fresh context for the walk when the session
-has one, so the reading does not fill this conversation; give it the scope,
-the questions below and `references/vocabulary.md`, and ask for candidates
-with the files and the evidence for each. Use the project's code index or LSP
-for callers and references when one is available, before falling back to
-search.
+checklist. When the scope is several areas, or too much code to read in this
+conversation, and the session has a subagent tool, hand the walk to a
+subagent: give it the scope, the questions below and
+`references/vocabulary.md`, and ask for candidates with the files and the
+evidence for each. Read a single module or a small area yourself. Use the
+project's code index or LSP for callers and references when one is
+available, before falling back to search.
 
 Questions that find candidates:
 
